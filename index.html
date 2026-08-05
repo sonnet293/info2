@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<title>게임 룰 가이드</title>
+<meta name="description" content="게임 룰 가이드 - 규칙을 쉽고 빠르게 확인하세요" />
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" as="style" crossorigin
+  href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="dark">
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="목차 열기" aria-expanded="false">
+      <span class="menu-icon"><span></span><span></span><span></span></span>
+    </button>
+    <a href="#/" class="brand">게임 룰 가이드</a>
+    <button class="icon-btn theme-btn" id="themeBtn" aria-label="테마 전환">
+      <svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20"><path d="M12 4V2M12 22v-2M4 12H2M22 12h-2M5.64 5.64 4.22 4.22M19.78 19.78l-1.42-1.42M5.64 18.36 4.22 19.78M19.78 4.22l-1.42 1.42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/></svg>
+      <svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav class="toc" id="toc" aria-label="목차"></nav>
+    </aside>
+
+    <main class="content">
+      <article class="chapter" id="chapter"></article>
+
+      <nav class="chapter-nav">
+        <button class="nav-btn nav-prev" id="prevBtn" type="button">
+          <span class="nav-arrow">←</span>
+          <span class="nav-text">
+            <small>이전</small>
+            <span class="nav-title" id="prevTitle"></span>
+          </span>
+        </button>
+        <button class="nav-btn nav-next" id="nextBtn" type="button">
+          <span class="nav-text nav-text-right">
+            <small>다음</small>
+            <span class="nav-title" id="nextTitle"></span>
+          </span>
+          <span class="nav-arrow">→</span>
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
